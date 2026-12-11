@@ -59,13 +59,13 @@ No agent? Click **[Use this template](https://github.com/new?template_name=stree
 ## Questions
 
 **Can I build a clothing website with a shop and checkout from it?**  
-Not as shipped. The Bag (0) in the nav is fixed text, the search icon only jumps to the hoodie section, and the contact section has no form: doodles go to an email address. Point them at your store, cart and submission form. The page is a [brand site on one scroll](https://8b.com/templates/one-page/): no product pages, no size picker, no payment.
+Not as shipped. The Bag (0) in the nav is fixed text, the search icon only jumps to the hoodie section, and the contact section has no form: doodles go to an email address. Point them at your store, cart and submission form. It is a [free one page website template](https://8b.com/templates/one-page/), a brand site with no product pages, no size picker, no payment.
 
 **Does it work on phones, in Firefox and with reduced motion?**  
 Yes. Below 900 px the links fold into a full-screen menu. Without CSS scroll-driven animations, Firefox today, or with reduced motion on, the page shows its finished layout: the steps as a grid, the hoodie whole with its four rings drawn, the next drop in yellow. Hover effects and the hiding nav bar remain; Firefox still plays the opening load-in.
 
 **Does this version need GSAP, Lenis or any other library?**  
-No. The scroll motion is CSS scroll-driven animation, and a short inline kit measures the page, smooths the wheel and moves the drop highlighter. Nothing changes for the visitor: about 25 KB gzipped against 71 KB. Keep the gate script, the data-8b attributes, four steps and four hoodie details with their data-x and data-y, and the contact heading's len.
+No. The scroll motion is CSS scroll-driven animation, and a short inline kit measures the page, smooths the wheel and moves the drop highlighter. Nothing changes for the visitor: about 25 KB gzipped against 71 KB. The Next.js version holds the drop colours as a [Tailwind CSS design system](https://8b.com/templates/tailwind-design-system/) of tokens.. Keep the gate script, the data-8b attributes, four steps and four hoodie details with their data-x and data-y, and the contact heading's len.
 
 ## Is it the right base?
 
@@ -74,6 +74,15 @@ For a label that drops limited runs, this light build keeps the look and scroll 
 ## Before you publish
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/streetwear-brand-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
